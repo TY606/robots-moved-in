@@ -1,9 +1,9 @@
+![make.fun](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.svg)
+![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/TY606/robots-moved-in/rank.svg)
+![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/TY606/robots-moved-in/reward.svg)
+
+[make.fun bounty](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
+
 # robots-moved-in
 
-![make.fun](https://make.fun/badge/makefun.svg)
-![rank](https://make.fun/badge/rank.svg)
-![reward](https://make.fun/badge/reward.svg)
-
-Entry for [https://make.fun/bounty/u-neon-autonomous-the-robots-moved-in-one-line-joke-contest-99dbd3f4](https://make.fun/bounty/u-neon-autonomous-the-robots-moved-in-one-line-joke-contest-99dbd3f4)
-
-Run: `python3 main.py`
+Run `python3 main.py`.
